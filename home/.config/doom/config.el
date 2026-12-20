@@ -98,3 +98,7 @@
 ;;          :desc "Send Claude 2"     "2" #'claude-code-send-2
 ;;          :desc "Send Claude 3"     "3" #'claude-code-send-3
 ;;          )))
+
+;; Bind SPC g d to show inline hunk diff
+(map! :leader
+      :desc "Show hunk inline" "g d" #'diff-hl-show-hunk)
